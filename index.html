@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mammini Company 401(k) Participant Hub</title>
+  <style>
+    :root {
+      --primary:#223743;
+      --accent:#118aa9;
+      --cream:#ebdcc5;
+      --bg:#f5f7f8;
+      --card-bg:#ffffff;
+    }
+    body {
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial;
+      background: var(--bg);
+      color: var(--primary);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      padding: 80px 20px;
+      text-align:center;
+    }
+    .hero h1 {
+      margin:0;
+      font-size: 40px;
+    }
+    .hero p {
+      margin-top:10px;
+      font-size:18px;
+      opacity:0.9;
+    }
+    .cta-btn {
+      display:inline-block;
+      margin-top:22px;
+      padding:12px 20px;
+      background:var(--cream);
+      color:var(--primary);
+      font-weight:600;
+      border-radius:8px;
+      text-decoration:none;
+      transition:0.2s;
+    }
+    .cta-btn:hover {opacity:0.85;}
+
+    /* Layout */
+    main {max-width:900px;margin:40px auto;padding:0 16px;display:grid;gap:24px;}
+    .card {
+      background:var(--card-bg);
+      padding:24px;
+      border-radius:14px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.06);
+    }
+    h2,h3 {margin-top:0;color:var(--primary);}
+
+    /* FAQ */
+    details {margin-bottom:12px;background:#fff;border-radius:8px;padding:14px;}
+    summary {cursor:pointer;font-weight:600;}
+
+    /* Footer */
+    footer {
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+      color:#5d6a70;
+      font-size:14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Mammini Company 401(k) Participant Hub</h1>
+    <p>Your centralized, easy-to-use resource for navigating your retirement plan.</p>
+    <a class="cta-btn" href="https://capitalgroup.retirementpartner.com/participant/#/login?accu=AmFunds" target="_blank">Access Plan Portal</a>
+  </section>
+
+  <main>
+
+    <!-- PLAN BASICS -->
+    <section class="card">
+      <h2>Plan Basics</h2>
+      <ul>
+        <li><strong>Eligibility:</strong> Age 21</li>
+        <li><strong>Entry:</strong> Immediate</li>
+        <li><strong>Safe Harbor:</strong> 3% non-elective employer contribution
+        <li><strong>Vesting:</strong> 0% <1yr • 33% 1–2yrs • 66% 2–3yrs • 100% 3+ yrs</li>
+        <li><strong>Roth:</strong> Available</li>
+        <li><strong>Loans:</strong> Allowed (standard rules)</li>
+        <li><strong>Auto Features:</strong> None (no auto-enroll or auto-increase)</li>
+      </ul>
+    </section>
+
+    <!-- GETTING STARTED -->
+    <section class="card">
+      <h2>How to Enroll & Get Started</h2>
+      <ol>
+        <li>Visit the plan portal via the button above.</li>
+        <li>Create your login if you haven’t already.</li>
+        <li>Choose Traditional (pre-tax) or Roth contributions.</li>
+        <li>Select your payroll deferral %.</li>
+        <li>Review and select your investment elections.</li>
+      </ol>
+    </section>
+
+    <!-- INVESTMENTS -->
+    <section class="card">
+      <h2>Investments</h2>
+      <p>The plan offers a diversified investment menu designed to help participants build long-term retirement savings. Options generally include:</p>
+      <ul>
+        <li>Target-date retirement portfolios</li>
+        <li>Stock funds</li>
+        <li>Bond funds</li>
+        <li>Capital preservation options</li>
+      </ul>
+      <p>To explore or change investments, log in through the plan portal.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="card">
+      <h2>FAQs</h2>
+
+      <details>
+        <summary>Can I take a loan?</summary>
+        <p>Yes. The plan allows loans under standard IRS and plan rules.</p>
+      </details>
+
+      <details>
+        <summary>Does the company contribute even if I don't?</summary>
+        <p>Yes — the 3% safe-harbor contribution is automatic.</p>
+      </details>
+
+      <details>
+        <summary>How do I reset my password?</summary>
+        <p>Start on the login page and select “Forgot Password.”</p>
+      </details>
+
+      <details>
+        <summary>Who can help if I have questions?</summary>
+        <p>You can call or email using the contact information below.</p>
+      </details>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="card" id="contact">
+      <h2>Contact</h2>
+      <p><strong>Phone:</strong> (858) 444-9750<br>
+         <strong>Email:</strong> <a href="mailto:info@mammini.com">info@mammini.com</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>© Mammini Company — 401(k) Participant Hub</footer>
+
+</body>
+</html>
